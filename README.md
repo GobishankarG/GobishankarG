@@ -67,10 +67,6 @@ I build full-stack web and mobile apps end to end, from database schema to API t
 ### 📊 GitHub Stats
 
 <div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=GobishankarG&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&cache_seconds=86400" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GobishankarG&layout=compact&hide_border=true&theme=transparent&cache_seconds=86400" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com/?user=GobishankarG&theme=transparent&hide_border=true" alt="GitHub streak" />
 
 </div>
